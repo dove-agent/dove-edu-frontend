@@ -1,8 +1,8 @@
 # dove-edu-frontend
 
-React + Vite single-page application for **Dove**, a dual-audience autonomous evaluator agent for education. Deployed to Vercel; speaks REST + WebSocket to the [dove-edu-backend](https://github.com/jhcontext/dove-edu-backend) Chalice API on AWS Lambda.
+React + Vite single-page application for **Dove**, a dual-audience autonomous evaluator agent for education. Deployed to Vercel; speaks REST + WebSocket to the [dove-edu-backend](https://github.com/dove-agent/dove-edu-backend) Chalice API on AWS Lambda. Both repos sit under the [dove-agent](https://github.com/dove-agent) organisation; the org-level profile + brand spec + per-vertical proposals live in the [.github](https://github.com/dove-agent/.github) repo there.
 
-Architecture and use cases are described in the IJAIED paper *"Dove: The Rubric as Shared Contract — An Auditable Autonomous AI Agent for Professors and Students."*
+Architecture and use cases are described in the IJAIED paper *"Dove: An Auditable Autonomous AI Agent for Professors and Students"* (working title — see the companion [paper repository](https://github.com/jhcontext/jhcontext-papers)).
 
 ## Status
 
